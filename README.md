@@ -1,5 +1,7 @@
 # The-code
 
+> **🌐 Live site:** https://science-wizard.github.io/The-code/
+>
 > **Built site:** The full platform described below is implemented as a
 > static site in [`docs/`](docs/index.html) (`docs/` → GitHub Pages on
 > `main`). Open `docs/index.html` in a browser, or preview locally with
