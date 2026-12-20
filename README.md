@@ -1,5 +1,12 @@
 # The-code
 
+> **Built site:** The full platform described below is implemented as a
+> static site in [`docs/`](docs/index.html) (`docs/` → GitHub Pages on
+> `main`). Open `docs/index.html` in a browser, or preview locally with
+> `python3 -m http.server 8765 --directory docs` → http://localhost:8765.
+> No build step, no dependencies to install. Progress (lessons, dilemmas,
+> reflections, goals, radar) persists in the browser's localStorage.
+
 # 🛡️ THE AVENGERS CODE
 
 ### The Psychology, Philosophy and Humanity Behind Earth's Mightiest Heroes.

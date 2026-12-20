@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>THE AVENGERS CODE — The Psychology Behind Earth's Mightiest Heroes</title>
+<meta name="description" content="Beyond the powers. Beyond the battles. Discover the human behind the hero. Thirty film lessons in psychology, philosophy, courage and character.">
+<meta property="og:title" content="THE AVENGERS CODE — What Makes a Hero?">
+<meta property="og:description" content="Power can make someone extraordinary. Character determines what they do with that power.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='28' fill='%23071426' stroke='%23E62429' stroke-width='4'/%3E%3Cpath d='M32 14 L40 46 L32 38 L24 46 Z' fill='%23F5B041'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#app">Skip to content</a>
+<canvas id="particles" aria-hidden="true"></canvas>
+<div class="vignette" aria-hidden="true"></div>
+
+<header class="topbar" id="topbar">
+  <a class="brand" href="#/" aria-label="The Avengers Code — home">
+    <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="27"/><path d="M32 13 L41 47 L32 38.5 L23 47 Z"/></svg></span>
+    <span class="brand-text">THE AVENGERS <b>CODE</b><small>PSYCHOLOGY · PHILOSOPHY · HUMANITY</small></span>
+  </a>
+  <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+  <nav class="main-nav" id="mainNav" aria-label="Primary">
+    <a href="#/" data-nav="home">Home</a>
+    <a href="#/lessons" data-nav="lessons">The 30 Lessons</a>
+    <div class="nav-drop">
+      <button class="drop-btn" aria-haspopup="true" aria-expanded="false" id="charDropBtn">Character Files ▾</button>
+      <div class="drop-menu" id="charDrop" role="menu">
+        <a href="#/characters" role="menuitem">All Character Files</a>
+        <a href="#/characters?group=Avengers" role="menuitem">Avengers</a>
+        <a href="#/characters?group=Guardians" role="menuitem">Guardians</a>
+        <a href="#/characters?group=Spider-Man" role="menuitem">Spider-Man</a>
+        <a href="#/characters?group=Wakanda" role="menuitem">Wakanda</a>
+        <a href="#/characters?group=Other Heroes" role="menuitem">Other Heroes</a>
+        <a href="#/characters?group=Antagonists" role="menuitem">Antagonists</a>
+      </div>
+    </div>
+    <a href="#/psychology" data-nav="psychology">Psychology Lab</a>
+    <a href="#/philosophy" data-nav="philosophy">Philosophy Archive</a>
+    <a href="#/gentleman" data-nav="gentleman">The Gentleman's Code</a>
+    <a href="#/dilemmas" data-nav="dilemmas">Moral Dilemmas</a>
+    <a href="#/relationships" data-nav="relationships">Relationships</a>
+    <a href="#/moments" data-nav="moments">Cinematic Moments</a>
+    <a href="#/timeline" data-nav="timeline">Timeline</a>
+    <a href="#/challenge" data-nav="challenge">Daily Hero Challenge</a>
+    <a class="nav-cta" href="#/dashboard" data-nav="dashboard">My Development</a>
+  </nav>
+</header>
+
+<main id="app" tabindex="-1"></main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div>
+      <p class="footer-mark">THE AVENGERS CODE</p>
+      <p class="serif">The real hero is the person you choose to become when nobody is watching.</p>
+      <p class="foot-cols">
+        <span><b>Strength</b> without compassion is intimidation.</span>
+        <span><b>Intelligence</b> without responsibility is dangerous.</span>
+        <span><b>Ambition</b> without integrity is destructive.</span>
+        <span><b>Confidence</b> without humility is arrogance.</span>
+        <span><b>Power</b> without character is meaningless.</span>
+      </p>
+    </div>
+    <nav aria-label="Footer">
+      <b>Explore</b>
+      <a href="#/lessons">The 30 Lessons</a><a href="#/characters">Character Files</a><a href="#/psychology">Psychology Lab</a><a href="#/philosophy">Philosophy Archive</a><a href="#/gentleman">The Gentleman's Code</a>
+    </nav>
+    <nav aria-label="Footer practice">
+      <b>Practice</b>
+      <a href="#/dilemmas">Moral Dilemmas</a><a href="#/relationships">Relationship Explorer</a><a href="#/moments">Cinematic Moments</a><a href="#/timeline">Avengers Timeline</a><a href="#/challenge">Daily Hero Challenge</a><a href="#/dashboard">My Development</a>
+    </nav>
+    <div class="disclaimer">
+      <b>Unofficial educational project</b>
+      <p>THE AVENGERS CODE is an independent, fan-created educational and critical-analysis platform. It is not affiliated with, endorsed, or sponsored by Marvel or Disney. All writing here is original commentary. Character names are referenced nominatively for critical discussion only; no copyrighted artwork, footage, dialogue, scripts, or music is reproduced. Silhouettes and emblems are original illustrations.</p>
+      <p>Psychological readings are interpretations of fictional behaviour — not diagnoses, and not scientifically validated assessments of any real person.</p>
+    </div>
+  </div>
+  <p class="footer-base">THE AVENGERS CODE · Beyond the powers. Beyond the battles. Discover the human behind the hero.</p>
+</footer>
+
+<script src="assets/data-lessons.js"></script>
+<script src="assets/data-characters.js"></script>
+<script src="assets/data-content.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
